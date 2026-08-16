@@ -193,6 +193,7 @@ A list of Discord Bots that can be self hosted by anyone & everyone.
 * [discord-tickets](https://github.com/discord-tickets/bot) - A ticket management bot for Discord.
 * [aoede](https://github.com/codetheweb/aoede) - A self-hosted Spotify Discord music bot.
 * [NadekoBot](https://gitlab.com/Kwoth/nadekobot) - A self-hostable general purpose Discord bot.
+* [Aeon](https://github.com/aeonfun/aeon) - An autonomous AI agent framework that reports to Discord with interactive buttons and inbound command routing.
 
 **[Back To Top](#contents)**
 
