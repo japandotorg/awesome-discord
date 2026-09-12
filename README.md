@@ -193,6 +193,7 @@ A list of Discord Bots that can be self hosted by anyone & everyone.
 * [discord-tickets](https://github.com/discord-tickets/bot) - A ticket management bot for Discord.
 * [aoede](https://github.com/codetheweb/aoede) - A self-hosted Spotify Discord music bot.
 * [NadekoBot](https://gitlab.com/Kwoth/nadekobot) - A self-hostable general purpose Discord bot.
+* [Botik](https://github.com/777genius/discord-meeting-assistant) - Self-hosted Discord meeting assistant that records voice calls, posts transcripts and summaries, and answers questions about the meeting.
 
 **[Back To Top](#contents)**
 
